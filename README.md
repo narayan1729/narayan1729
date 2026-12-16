@@ -1,103 +1,132 @@
+<!-- =========================================================
+     HEADER BANNER (Animated Wave + Typing Intro)
+     ========================================================= -->
 <div align="center">
-  <!-- Epic Thousand Sunny Sailing Banner -->
-  <img src="https://media.giphy.com/media/C3brYLms1bhv2/giphy.gif" alt="Thousand Sunny One Piece Banner" width="100%" style="border-radius: 15px; box-shadow: 0px 4px 15px rgba(255, 215, 0, 0.3);"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Narayan%20Kakade&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%40%20NIT%20Jalandhar%20%7C%20ML%20%26%20Computer%20Vision%20%7C%20Competitive%20Programming&descAlignY=62&descSize=16" alt="Narayan Kakade Header Banner" />
+</div>
 
-  <h2>☠️ 「 THE GRAND LINE AWAITS • I'm Narayan Kakade 」 ☠️</h2>
-  <h3>🏴‍☠️ B.Tech CSE @ NIT Jalandhar | Codeforces Pirate | Machine Learning 🏴‍☠️</h3>
-  <i>"I'm going to be the King of the Coders!"</i>
-
-  <br><br>
-
-  <!-- One Piece Themed Typing SVG (Gold Color) -->
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&weight=700&size=24&pause=1000&color=FFD700&center=true&vCenter=true&width=800&lines=Navigating+the+Tech+Grand+Line;Current+Bounty+Goal:+Codeforces+Specialist;Devil+Fruit:+Machine+Learning+%26+Computer+Vision;Looking+for+Nakama+to+Build+the+Future!" alt="Typing SVG" />
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=B.Tech+CSE+Undergrad+at+NIT+Jalandhar;Building+with+Machine+Learning%2C+Computer+Vision+%26+Local+LLMs;Competitive+Programmer+on+Codeforces;Engineering+Practical+Tech+for+Social+Impact" alt="Typing SVG" />
   </a>
 </div>
 
-<br>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-### 🧭 The Pirate's Log (About My Journey)
-
-<img align="right" width="220" src="https://media.giphy.com/media/p8Qp7FFGfLcEE/giphy.gif" alt="Luffy Determined" style="border-radius: 10px; margin-left: 15px;"/>
-
-The journey to the New World requires strong Haki and unbreakable logic. I am currently in my training arc, preparing for the summer placement season and building tools that make a real impact on the world. 
-
-*   **Current Island:** Undergrad studying CSE at **NIT Jalandhar**.
-*   **Haki Training:** Sharpening my competitive programming skills on **Codeforces**. My immediate target? Unlocking the **Specialist** rank!
-*   **Devil Fruit Abilities:** Deeply invested in **Artificial Intelligence, Machine Learning**, and using local LLMs & Computer Vision for social impact.
-*   **When Not Sailing:** You can find me participating in entrepreneurship challenges (like the Tata Imagination Challenge) or watching some underrated anime.
-
-<br>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-### ⚔️ Arsenal & Weapons (Tech Stack)
-
+<!-- =========================================================
+     SOCIAL & CODING PROFILE BADGES
+     ========================================================= -->
 <div align="center">
-  <p><i>The tools I use to conquer the seas of development:</i></p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,flutter,opencv,numpy,html,css,firebase,git,github,linux&perline=6&theme=dark" />
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://codeforces.com/profile/YOUR_CODEFORCES_HANDLE">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://YOUR_RESUME_LINK">
+    <img src="https://img.shields.io/badge/Resume-0EA5E9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
 </div>
 
-<br>
+<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+---
 
-### 📜 Poneglyphs Decoded (Featured Projects)
+## About Me
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🗣️ GestureSpeak AI</h3>
-      <img src="https://media.giphy.com/media/13Uqp5IGFpmDle/giphy.gif" width="150" style="border-radius:10px;"/><br><br>
-      <p>An assistive communication platform mapping physical gestures to commands using <b>Computer Vision</b> and local <b>Large Language Models</b>.</p>
-    </td>
-    <td width="50%" align="center">
-      <h3>🏛️ BHARAT360</h3>
-      <img src="https://media.giphy.com/media/4OBq5v6J4sgje/giphy.gif" width="150" style="border-radius:10px;"/><br><br>
-      <p>A civic education tool designed to increase legal awareness, democratize rights, and simplify access to government welfare schemes.</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <h3>📚 AcadNest</h3>
-      <p>A centralized study hub platform engineered to support, organize, and streamline academic resources for university students.</p>
-    </td>
-  </tr>
-</table>
+- **Education:** B.Tech in Computer Science &amp; Engineering at **NIT Jalandhar**.
+- **Core Focus:** **Machine Learning**, **Computer Vision**, and deploying **local LLMs** for assistive and social-impact applications.
+- **Problem Solving:** Active competitive programmer on **Codeforces**, sharpening algorithms and data structures while targeting **Specialist** rank.
+- **Current Goal:** Preparing for the upcoming **summer internship / placement season** and open to collaborative engineering projects.
 
-<br>
+<details>
+<summary><b>Background, initiatives &amp; interests (click to expand)</b></summary>
+<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+- **Entrepreneurship &amp; Case Challenges:** Participant in national innovation challenges, including the **Tata Imagination Challenge**.
+- **Engineering Philosophy:** Focused on building accessible, real-world tools—from civic-tech awareness platforms to vision-driven assistive systems.
+- **Beyond Code:** Exploring underrated anime and staying up to date with open-weight AI research.
 
-### 💰 Wanted Posters (GitHub Stats)
+</details>
+
+---
+
+## Tech Stack
 
 <div align="center">
-  <!-- Custom Colored Stats: Dark Background with Pirate Gold and Red Accents -->
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=111111&title_color=FFD700&icon_color=FF0000&text_color=FFFFFF&hide_border=true" alt="GitHub Stats" width="48%" />
-  </a>
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&background=111111&fire=FF0000&ring=FFD700&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD700&sideLabels=FFD700&dates=FFFFFF&hide_border=true" alt="GitHub Streak" width="48%" />
-  </a>
+
+**Languages &amp; Core Development**  
+<img src="https://skillicons.dev/icons?i=cpp,py,flutter,html,css&theme=dark" alt="Languages and Frameworks" />
+
+**Tools, Cloud &amp; Platforms**  
+<img src="https://skillicons.dev/icons?i=firebase,git,github,linux&theme=dark" alt="Tools and Platforms" />
+
+**AI, Machine Learning &amp; Vision**  
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Computer_Vision-0EA5E9?style=for-the-badge&logoColor=white" alt="Computer Vision" />
+<img src="https://img.shields.io/badge/Local_LLMs-1E293B?style=for-the-badge&logoColor=38BDF8" alt="Local LLMs" />
+
 </div>
 
-<br>
+---
+
+## Featured Projects
+
+| Project | Description | Focus / Stack | Links |
+| :--- | :--- | :--- | :---: |
+| **GestureSpeak AI** | Assistive communication platform mapping physical gestures to actionable commands using Computer Vision and local Large Language Models. | `Python`, `OpenCV`, `Local LLMs` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/GestureSpeak-AI) |
+| **BHARAT360** | Civic education platform built to increase legal awareness, democratize citizen rights, and simplify discovery of government welfare schemes. | `Civic Tech`, `Web / Mobile` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/BHARAT360) |
+| **AcadNest** | Centralized academic hub engineered to organize, share, and streamline study resources for university students. | `Flutter / Web`, `Firebase` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/AcadNest) |
+
+<details>
+<summary><b>Project architecture &amp; impact notes (click to expand)</b></summary>
+<br/>
+
+- **GestureSpeak AI:** Runs inference locally to preserve user privacy and keep latency low without relying on paid cloud APIs.
+- **BHARAT360:** Bridges the information gap around public welfare eligibility and legal literacy through a structured, accessible interface.
+- **AcadNest:** Consolidates scattered course notes, exam prep material, and university resources into one searchable student workflow.
+
+</details>
+
+---
+
+## GitHub Analytics
 
 <div align="center">
-  <!-- Top Languages Card -->
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=111111&title_color=FFD700&text_color=FFFFFF&hide_border=true" alt="Top Languages" />
-  </a>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
 </div>
 
-<br>
+<br/>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/PhZ51KElDP2Xq0HIfR/giphy.gif" width="300" alt="Straw Hat Crew Toast" style="border-radius: 15px;" />
-  <h3><i>"Come aboard and bring along all your hopes and dreams!"</i></h3>
-  <p><b>Let's connect and build something legendary!</b></p>
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<details>
+<summary><b>Contribution Activity Graph (click to expand)</b></summary>
+<br/>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&hide_border=true" alt="Activity Graph" />
+</div>
+</details>
+
+---
+
+<!-- =========================================================
+     FOOTER BANNER & VISITOR COUNTER
+     ========================================================= -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0EA5E9&style=flat-square" alt="Profile Views" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100&section=footer" alt="Footer Banner" />
 </div>

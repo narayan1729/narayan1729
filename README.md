@@ -79,9 +79,9 @@
 
 | Project | Description | Focus / Stack | Links |
 | :--- | :--- | :--- | :---: |
-| **GestureSpeak AI** | Assistive communication platform mapping physical gestures to actionable commands using Computer Vision and local Large Language Models. | `Python`, `OpenCV`, `Local LLMs` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/GestureSpeak-AI) |
-| **BHARAT360** | Civic education platform built to increase legal awareness, democratize citizen rights, and simplify discovery of government welfare schemes. | `Civic Tech`, `Web / Mobile` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/BHARAT360) |
-| **AcadNest** | Centralized academic hub engineered to organize, share, and streamline study resources for university students. | `Flutter / Web`, `Firebase` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/AcadNest) |
+| **GestureSpeak AI** | Assistive communication platform mapping physical gestures to actionable commands using Computer Vision and local Large Language Models. | `Python`, `OpenCV`, `Local LLMs` | [Repo](https://github.com/narayan1729/GestureSpeak-AI) |
+| **BHARAT360** | Civic education platform built to increase legal awareness, democratize citizen rights, and simplify discovery of government welfare schemes. | `Civic Tech`, `Web / Mobile` | [Repo](https://github.com/narayan1729/BHARAT360) |
+| **AcadNest** | Centralized academic hub engineered to organize, share, and streamline study resources for university students. | `Flutter / Web`, `Firebase` | [Repo](https://github.com/narayan1729/AcadNest) |
 
 <details>
 <summary><b>Project architecture &amp; impact notes (click to expand)</b></summary>
@@ -98,14 +98,14 @@
 ## GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=narayan1729&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=narayan1729&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=narayan1729&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 <br/>
@@ -114,7 +114,7 @@
 <summary><b>Contribution Activity Graph (click to expand)</b></summary>
 <br/>
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=narayan1729&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&hide_border=true" alt="Activity Graph" />
 </div>
 </details>
 
@@ -124,7 +124,7 @@
      FOOTER BANNER & VISITOR COUNTER
      ========================================================= -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0EA5E9&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=narayan1729&label=Profile%20Views&color=0EA5E9&style=flat-square" alt="Profile Views" />
 </div>
 
 <div align="center">
